@@ -1,0 +1,94 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A person receiving a delivery package at their door",
+      "imageUrl": "https://images.unsplash.com/photo-1758523670564-d1d6a734dc0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZWxpdmVyeSUyMHBhY2thZ2V8ZW58MHx8fHwxNzY3MzQ5MDU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "delivery package"
+    },
+    {
+      "id": "category-groceries",
+      "description": "Aisle in a grocery store with fresh produce",
+      "imageUrl": "https://images.unsplash.com/photo-1584771145729-0bd9fda6529b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z3JvY2VyeSUyMHN0b3JlfGVufDB8fHx8MTc2NzM1ODg4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grocery store"
+    },
+    {
+      "id": "category-clothes",
+      "description": "Clothes hanging on a rack in a boutique",
+      "imageUrl": "https://images.unsplash.com/photo-1614990354198-b06764dcb13c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjbG90aGluZyUyMHJhY2t8ZW58MHx8fHwxNzY3NDMxODc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clothing rack"
+    },
+    {
+      "id": "category-essentials",
+      "description": "A collection of daily essential items like toiletries",
+      "imageUrl": "https://images.unsplash.com/photo-1691057185806-ea8b5b9a4506?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxob21lJTIwZXNzZW50aWFsc3xlbnwwfHx8fDE3Njc0MzE4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "home essentials"
+    },
+    {
+      "id": "category-electronics",
+      "description": "A display of the latest electronic gadgets",
+      "imageUrl": "https://images.unsplash.com/photo-1717295248302-543d5a49091f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxlbGVjdHJvbmljJTIwZ2FkZ2V0c3xlbnwwfHx8fDE3NjczNDI4MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electronic gadgets"
+    },
+    {
+      "id": "product-apple-1",
+      "description": "A fresh red apple",
+      "imageUrl": "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyZWQlMjBhcHBsZXxlbnwwfHx8fDE3Njc0MzE4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red apple"
+    },
+    {
+      "id": "product-apple-2",
+      "description": "A fresh red apple from another angle",
+      "imageUrl": "https://images.unsplash.com/photo-1759323326019-4341762a6d22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZnJlc2glMjBhcHBsZXxlbnwwfHx8fDE3Njc0MzE4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh apple"
+    },
+    {
+      "id": "product-tshirt-1",
+      "description": "A plain white t-shirt",
+      "imageUrl": "https://images.unsplash.com/photo-1522706604291-210a56c3b376?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aGl0ZSUyMHQtc2hpcnR8ZW58MHx8fHwxNzY3MzQ4ODIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white t-shirt"
+    },
+    {
+      "id": "product-tshirt-2",
+      "description": "A close up of a white t-shirt's fabric",
+      "imageUrl": "https://images.unsplash.com/photo-1675784332655-675d1a1ddcf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmYWJyaWMlMjB0ZXh0dXJlfGVufDB8fHx8MTc2NzQxMzc2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fabric texture"
+    },
+    {
+      "id": "product-milk-1",
+      "description": "A carton of milk",
+      "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtaWxrJTIwY2FydG9ufGVufDB8fHx8MTc2NzM1NzQ4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "milk carton"
+    },
+    {
+      "id": "product-jeans-1",
+      "description": "A pair of blue jeans",
+      "imageUrl": "https://images.unsplash.com/photo-1588544622467-6df9eef29c7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibHVlJTIwamVhbnN8ZW58MHx8fHwxNzY3NDE0MjkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue jeans"
+    },
+    {
+      "id": "product-soap-1",
+      "description": "A bar of soap",
+      "imageUrl": "https://images.unsplash.com/photo-1563398643312-ae05ad974668?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2FwJTIwYmFyfGVufDB8fHx8MTc2NzM2MzIyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soap bar"
+    },
+    {
+      "id": "product-headphones-1",
+      "description": "A pair of wireless headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1637780852590-8ab27248ec41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzY3MzM5NzM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "product-banana-1",
+      "description": "A bunch of bananas",
+      "imageUrl": "https://images.unsplash.com/photo-1745488791977-922f10f2a808?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyaXBlJTIwYmFuYW5hc3xlbnwwfHx8fDE3NjczNDkyOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ripe bananas"
+    },
+    {
+      "id": "product-hoodie-1",
+      "description": "A grey hoodie",
+      "imageUrl": "https://images.unsplash.com/photo-1637206613746-64063c3ec68c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmV5JTIwaG9vZGllfGVufDB8fHx8MTc2NzQwODAwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grey hoodie"
+    }
+  ]
+}
